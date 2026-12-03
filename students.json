@@ -1,0 +1,26 @@
+[
+    {
+        "name": "krishna",
+        "total": 276.0,
+        "average": 92.0,
+        "result": "Pass"
+    },
+    {
+        "name": "rahul",
+        "total": 262.0,
+        "average": 87.33333333333333,
+        "result": "Pass"
+    },
+    {
+        "name": "arjun",
+        "total": 255.0,
+        "average": 85.0,
+        "result": "Pass"
+    },
+    {
+        "name": "krishna",
+        "total": 264.0,
+        "average": 88.0,
+        "result": "Pass"
+    }
+]
